@@ -6,11 +6,24 @@ third_party {
     type: HOMEPAGE
     value: "https://github.com/googlefonts/roboto-classic"
   }
-  url {
-    type: ARCHIVE
-    value: "https://github.com/googlefonts/roboto-classic/releases/tag/v3.005"
+  identifier {
+    type: "Git"
+    value: "https://github.com/googlefonts/roboto-classic.git"
+    version: "78bf6e29ba18aae1bfb4fdbb4c485c260e376025"
+    closest_version: "v3.005"
   }
-  version: "3.005"
-  last_upgrade_date { year: 2023 month: 3 day: 13 }
+  identifier {
+    type: "Git"
+    value: "https://github.com/googlefonts/roboto-classic.git"
+    version: "b3ab25297a96373a8053db2d6fbf94b3ce61a8ac"
+    closest_version: "v3.011"
+  }
+  identifier {
+    type: "Git"
+    value: "https://github.com/googlefonts/roboto-classic.git"
+    version: "91d5d3e5b81efa04a77925cc609fdcdd7ee663d1"
+    closest_version: "v3.015"
+  }
+  last_upgrade_date { year: 2026 month: 1 day: 15 }
   license_type: NOTICE
 }
