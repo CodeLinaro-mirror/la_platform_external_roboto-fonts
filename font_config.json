@@ -35,6 +35,7 @@
                     "wdth": "100"
                 }
             }
-        ]
+        ],
+        "preload": "always"
     }
 ]
